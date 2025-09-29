@@ -1,0 +1,5 @@
+{
+  "name": "Hourly Time Calculator",
+  "description": "A simple and elegant hourly time calculator for creating invoices. Input your job start, lunch, and end times to get the total number of hours worked.",
+  "requestFramePermissions": []
+}
